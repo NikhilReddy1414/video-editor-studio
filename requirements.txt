@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+jinja2
+python-multipart
+aiofiles
+httpx
+pydantic
+opencv-python
+numpy
+faster-whisper

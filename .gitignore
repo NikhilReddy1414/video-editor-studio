@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Video & Media data (avoid uploading huge media files)
+data/video_editor/source_clips/*
+!data/video_editor/source_clips/.gitkeep
+data/video_editor/audio_library/*
+!data/video_editor/audio_library/.gitkeep
+data/video_editor/outputs/*
+!data/video_editor/outputs/.gitkeep
+data/video_editor/previews/*
+!data/video_editor/previews/.gitkeep
+data/video_editor/temp/*
+!data/video_editor/temp/.gitkeep
+
+# Local environment & IDE
+.env
+.vscode/
+.idea/

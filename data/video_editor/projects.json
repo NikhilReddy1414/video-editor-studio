@@ -1,0 +1,425 @@
+[
+  {
+    "id": "6d8bde7049944fbbbe28c5d73c2c520d",
+    "title": "Untitled Project",
+    "canvas_width": 1080,
+    "canvas_height": 1920,
+    "clips": [
+      {
+        "id": "9d6ee140554d45458ddc31db69709c77",
+        "source_video_path": "/Users/Shared/Video Editor/data/video_editor/source_clips/9d6ee140554d45458ddc31db69709c77.mp4",
+        "filename": "download.mp4",
+        "order": 0,
+        "trim_start": 0.0,
+        "trim_end": 28.8,
+        "zoom_effect": "zoom_in",
+        "style_preset": "none",
+        "rotation": 0,
+        "opacity": 1.0,
+        "speed": 1.0,
+        "volume": 100,
+        "fade_in": 0.0,
+        "fade_out": 0.8,
+        "duration_seconds": 28.8,
+        "width": 1080,
+        "height": 1920,
+        "fps": 25.0,
+        "codec": "h264",
+        "thumbnail_url": null,
+        "watermark_regions": [
+          {
+            "x": 855,
+            "y": 1695,
+            "w": 90,
+            "h": 90,
+            "canvas_w": 1080,
+            "canvas_h": 1920
+          }
+        ],
+        "crop_x": 0.0,
+        "crop_y": 0.0,
+        "crop_w": 0.0,
+        "crop_h": 0.0
+      }
+    ],
+    "audio_tracks_on_timeline": [],
+    "caption_style": {
+      "preset": "minimal",
+      "mode": "single_word",
+      "text_case": "upper",
+      "font_name": "Playfair Display",
+      "font_size": 27,
+      "position_pct": 66,
+      "text_color": "#ffffff",
+      "outline_color": "#000000",
+      "outline_width": 0
+    },
+    "created_at": "2026-08-18T19:30:56.854061+00:00",
+    "updated_at": "2026-08-18T19:31:21.558854+00:00",
+    "captions": [
+      {
+        "id": "cap_0",
+        "start_sec": 0.0,
+        "end_sec": 3.98,
+        "text": "Mr. Thompson, a lonely watchmaker, finds an old pocket watch.",
+        "words": [
+          {
+            "word": "Mr.",
+            "start": 0.0,
+            "end": 0.48
+          },
+          {
+            "word": "Thompson,",
+            "start": 0.6,
+            "end": 0.82
+          },
+          {
+            "word": "a",
+            "start": 1.24,
+            "end": 1.38
+          },
+          {
+            "word": "lonely",
+            "start": 1.38,
+            "end": 1.62
+          },
+          {
+            "word": "watchmaker,",
+            "start": 1.62,
+            "end": 2.3
+          },
+          {
+            "word": "finds",
+            "start": 2.68,
+            "end": 2.92
+          },
+          {
+            "word": "an",
+            "start": 2.92,
+            "end": 3.12
+          },
+          {
+            "word": "old",
+            "start": 3.12,
+            "end": 3.28
+          },
+          {
+            "word": "pocket",
+            "start": 3.28,
+            "end": 3.62
+          },
+          {
+            "word": "watch.",
+            "start": 3.62,
+            "end": 3.98
+          }
+        ]
+      },
+      {
+        "id": "cap_1",
+        "start_sec": 5.24,
+        "end_sec": 8.32,
+        "text": "The watch reveals a message from his childhood friend, Tommy.",
+        "words": [
+          {
+            "word": "The",
+            "start": 5.24,
+            "end": 5.38
+          },
+          {
+            "word": "watch",
+            "start": 5.38,
+            "end": 5.64
+          },
+          {
+            "word": "reveals",
+            "start": 5.64,
+            "end": 6.02
+          },
+          {
+            "word": "a",
+            "start": 6.02,
+            "end": 6.24
+          },
+          {
+            "word": "message",
+            "start": 6.24,
+            "end": 6.52
+          },
+          {
+            "word": "from",
+            "start": 6.52,
+            "end": 6.76
+          },
+          {
+            "word": "his",
+            "start": 6.76,
+            "end": 6.9
+          },
+          {
+            "word": "childhood",
+            "start": 6.9,
+            "end": 7.34
+          },
+          {
+            "word": "friend,",
+            "start": 7.34,
+            "end": 7.74
+          },
+          {
+            "word": "Tommy.",
+            "start": 8.12,
+            "end": 8.32
+          }
+        ]
+      },
+      {
+        "id": "cap_2",
+        "start_sec": 9.52,
+        "end_sec": 12.88,
+        "text": "Memories flood back as Mr. Thompson recalls their joyful days.",
+        "words": [
+          {
+            "word": "Memories",
+            "start": 9.52,
+            "end": 9.98
+          },
+          {
+            "word": "flood",
+            "start": 9.98,
+            "end": 10.28
+          },
+          {
+            "word": "back",
+            "start": 10.28,
+            "end": 10.62
+          },
+          {
+            "word": "as",
+            "start": 10.62,
+            "end": 10.82
+          },
+          {
+            "word": "Mr.",
+            "start": 10.82,
+            "end": 11.08
+          },
+          {
+            "word": "Thompson",
+            "start": 11.24,
+            "end": 11.48
+          },
+          {
+            "word": "recalls",
+            "start": 11.48,
+            "end": 12.08
+          },
+          {
+            "word": "their",
+            "start": 12.08,
+            "end": 12.18
+          },
+          {
+            "word": "joyful",
+            "start": 12.18,
+            "end": 12.5
+          },
+          {
+            "word": "days.",
+            "start": 12.5,
+            "end": 12.88
+          }
+        ]
+      },
+      {
+        "id": "cap_3",
+        "start_sec": 14.1,
+        "end_sec": 18.54,
+        "text": "Over 20 years, he secretly mentors Tommy, now a master watchmaker.",
+        "words": [
+          {
+            "word": "Over",
+            "start": 14.1,
+            "end": 14.38
+          },
+          {
+            "word": "20",
+            "start": 14.38,
+            "end": 14.72
+          },
+          {
+            "word": "years,",
+            "start": 14.72,
+            "end": 15.08
+          },
+          {
+            "word": "he",
+            "start": 15.44,
+            "end": 15.54
+          },
+          {
+            "word": "secretly",
+            "start": 15.54,
+            "end": 15.94
+          },
+          {
+            "word": "mentors",
+            "start": 15.94,
+            "end": 16.36
+          },
+          {
+            "word": "Tommy,",
+            "start": 16.36,
+            "end": 16.9
+          },
+          {
+            "word": "now",
+            "start": 17.22,
+            "end": 17.42
+          },
+          {
+            "word": "a",
+            "start": 17.42,
+            "end": 17.58
+          },
+          {
+            "word": "master",
+            "start": 17.58,
+            "end": 17.9
+          },
+          {
+            "word": "watchmaker.",
+            "start": 17.9,
+            "end": 18.54
+          }
+        ]
+      },
+      {
+        "id": "cap_4",
+        "start_sec": 19.68,
+        "end_sec": 23.28,
+        "text": "Visiting Tommy's shop, Mr. Thompson discovers the watch is missing.",
+        "words": [
+          {
+            "word": "Visiting",
+            "start": 19.68,
+            "end": 20.1
+          },
+          {
+            "word": "Tommy's",
+            "start": 20.1,
+            "end": 20.66
+          },
+          {
+            "word": "shop,",
+            "start": 20.66,
+            "end": 20.88
+          },
+          {
+            "word": "Mr.",
+            "start": 21.26,
+            "end": 21.44
+          },
+          {
+            "word": "Thompson",
+            "start": 21.6,
+            "end": 21.84
+          },
+          {
+            "word": "discovers",
+            "start": 21.84,
+            "end": 22.28
+          },
+          {
+            "word": "the",
+            "start": 22.28,
+            "end": 22.6
+          },
+          {
+            "word": "watch",
+            "start": 22.6,
+            "end": 22.86
+          },
+          {
+            "word": "is",
+            "start": 22.86,
+            "end": 23.02
+          },
+          {
+            "word": "missing.",
+            "start": 23.02,
+            "end": 23.28
+          }
+        ]
+      },
+      {
+        "id": "cap_5",
+        "start_sec": 24.12,
+        "end_sec": 27.76,
+        "text": "Tommy leaves a note beside the empty case, time to let go.",
+        "words": [
+          {
+            "word": "Tommy",
+            "start": 24.12,
+            "end": 24.76
+          },
+          {
+            "word": "leaves",
+            "start": 24.76,
+            "end": 25.04
+          },
+          {
+            "word": "a",
+            "start": 25.04,
+            "end": 25.22
+          },
+          {
+            "word": "note",
+            "start": 25.22,
+            "end": 25.38
+          },
+          {
+            "word": "beside",
+            "start": 25.38,
+            "end": 25.72
+          },
+          {
+            "word": "the",
+            "start": 25.72,
+            "end": 26.04
+          },
+          {
+            "word": "empty",
+            "start": 26.04,
+            "end": 26.26
+          },
+          {
+            "word": "case,",
+            "start": 26.26,
+            "end": 26.6
+          },
+          {
+            "word": "time",
+            "start": 26.98,
+            "end": 27.2
+          },
+          {
+            "word": "to",
+            "start": 27.2,
+            "end": 27.38
+          },
+          {
+            "word": "let",
+            "start": 27.38,
+            "end": 27.54
+          },
+          {
+            "word": "go.",
+            "start": 27.54,
+            "end": 27.76
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+  <!-- HEADER -->
+  <header id="header">
+    <div class="logo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+      </svg>
+      <span>Studio</span>
+    </div>
+
+    <input id="projectTitle" value="Untitled Project" spellcheck="false" title="Click to rename" />
+
+    <div class="sep"></div>
+
+    <button class="hbtn-icon" id="undoBtn" title="Undo (⌘Z)">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 00-9-9 9 9 0 00-6 2.3L3 13"/></svg>
+    </button>
+    <button class="hbtn-icon" id="redoBtn" title="Redo (⌘⇧Z)">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7v6h-6"/><path d="M3 17a9 9 0 019-9 9 9 0 016 2.3L21 13"/></svg>
+    </button>
+
+    <div class="sep"></div>
+
+    <button class="hbtn" id="saveBtn">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+      Save
+    </button>
+
+    <div class="spacer"></div>
+
+    <span id="canvasBadge" title="Change canvas size">1080×1920</span>
+
+    <div class="sep"></div>
+
+    <button class="hbtn" id="voiceAgentBtn" onclick="toggleVoiceAgent()" style="background:rgba(168,85,247,0.15);border:1px solid var(--purple);color:var(--purple);font-weight:700;display:flex;align-items:center;gap:6px">
+      <span style="font-size:14px">🎙️</span> Voice Mode: OFF
+    </button>
+
+    <div class="sep"></div>
+
+    <button class="hbtn primary" id="exportBtn">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Export
+    </button>
+  </header>
